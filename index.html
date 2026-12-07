@@ -24,7 +24,7 @@
 <body>
 <header>
   <h1>Koloni</h1>
-  <p>Gizlilik Politikası ve KVKK Aydınlatma Metni · Son güncelleme: 07.12.2026</p>
+  <p>Gizlilik Politikası ve KVKK Aydınlatma Metni · Son güncelleme: 08.12.2026</p>
 </header>
 <main>
 <nav><a href="#gizlilik">Gizlilik Politikası</a><a href="#kvkk">KVKK Aydınlatma Metni</a><a href="hesap-silme.html">Hesap silme</a></nav>
@@ -47,7 +47,8 @@
 <h3>3. Hangi verileri topluyoruz?</h3>
 <table>
 <tr><th>Veri</th><th>Açıklama</th><th>Kaynağı</th></tr>
-<tr><td>E-posta adresi</td><td>Hesap oluşturma, giriş, hesap onayı ve şifre sıfırlama</td><td>Sizden (kayıt)</td></tr>
+<tr><td>E-posta adresi</td><td>Hesap oluşturma, giriş, hesap onayı ve şifre sıfırlama</td><td>Sizden (kayıt) veya Google ile girişte Google'dan</td></tr>
+<tr><td>Ad (yalnızca Google ile girişte)</td><td>Google hesabınızdaki ad; hesap yönetimi için</td><td>Google ile girişte Google'dan</td></tr>
 <tr><td>Şifre</td><td>Yalnızca kimlik doğrulama hizmeti tarafından özetlenmiş (hash) olarak saklanır; biz göremeyiz</td><td>Sizden</td></tr>
 <tr><td>Kullanıcı adı</td><td>Profiliniz; kolonideki ve yuvadaki bağlı olduğunuz kişiler tarafından görülebilir</td><td>Sizden</td></tr>
 <tr><td>Davet kodu ve davet ilişkileri</td><td>Sizi kimin davet ettiği, sizin kimleri davet ettiğiniz (Kolonim)</td><td>Sizden / Uygulama</td></tr>
@@ -57,6 +58,7 @@
 <tr><td>Sefer ve kırıntı kayıtları</td><td>Sefer başlangıç/bitiş zamanları, taşıma hızı, kiler defteri kayıtları</td><td>Uygulama kullanımınızdan</td></tr>
 <tr><td>Zaman damgaları</td><td>Kayıt, profil tamamlama, cihazın ilk/son görülme zamanı, cihaz kayıt olayları</td><td>Sunucu</td></tr>
 <tr><td>Teknik kayıtlar</td><td>Hizmet sağlayıcının güvenlik ve işletim amacıyla kısa süre tuttuğu bağlantı kayıtları (örn. IP adresi, istek zamanı)</td><td>Otomatik</td></tr>
+<tr><td>Çökme ve hata kayıtları (Firebase Crashlytics)</td><td>Uygulama çöktüğünde veya hata oluştuğunda: hata ayrıntısı (stack trace), cihaz modeli, işletim sistemi ve uygulama sürümü, Crashlytics kurulum kimliği ve hesabınızın rastgele kullanıcı kimliği (UUID — e-posta veya ad değil)</td><td>Firebase Crashlytics SDK'sı tarafından cihazınızdan</td></tr>
 <tr><td>Reklam ödülü kayıtları</td><td>İzlediğiniz ödüllü reklamın işlem kimliği, reklam birimi, verilen bonus kırıntı, zamanı ve sonucu</td><td>Google AdMob doğrulaması ve Uygulama</td></tr>
 <tr><td>Reklam verileri (Google AdMob)</td><td>Reklam kimliği (Android Advertising ID; iOS'ta yalnızca izin verirseniz IDFA), IP adresi, cihaz ve uygulama bilgileri, reklam etkileşimleri ve izin tercihiniz. Bu verileri doğrudan Google toplar ve işler.</td><td>Google AdMob SDK'sı</td></tr>
 <tr><td>IP adresi özeti</td><td>Cihaz kaydı sırasında IP adresinin tek yönlü SHA-256 özeti; yalnızca çoklu/sahte hesap incelemesi için kullanılır</td><td>Sunucu</td></tr>
@@ -89,6 +91,8 @@
 <table>
 <tr><th>Hizmet sağlayıcı</th><th>Rolü</th><th>Veri</th></tr>
 <tr><td>Supabase, Inc.</td><td>Veritabanı, kimlik doğrulama ve barındırma</td><td>Bu politikadaki hesap ve kullanım verileri</td></tr>
+<tr><td>Google LLC (yalnızca "Google ile devam et" seçeneğini kullanırsanız)</td><td>Kimlik doğrulama</td><td>Google hesabınızın e-posta adresi, adı ve temel profil kimliği</td></tr>
+<tr><td>Google LLC (Firebase Crashlytics)</td><td>Uygulama çökmelerini ve hatalarını tespit edip düzeltmek</td><td>Çökme/hata kayıtları, cihaz ve uygulama bilgileri, kurulum kimliği, rastgele kullanıcı kimliği (UUID)</td></tr>
 <tr><td>Google LLC (Gmail)</td><td>Hesap onayı, şifre sıfırlama ve hesap güvenliği bildirimi e-postalarının gönderimi</td><td>E-posta adresi ve e-postanın içeriği (ör. onay bağlantısı)</td></tr>
 <tr><td>Google LLC / Google Ireland Limited (AdMob)</td><td>Reklam gösterimi, reklam ölçümü, ödüllü reklamın sunucu doğrulaması</td><td>Reklam kimliği, IP adresi, cihaz/uygulama bilgileri, reklam etkileşimleri; ödüllü reklamlarda ayrıca hesabınızın rastgele kullanıcı kimliği (UUID — e-posta veya kullanıcı adı değil)</td></tr>
 </table>
